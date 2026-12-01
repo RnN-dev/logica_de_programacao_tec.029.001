@@ -14,6 +14,8 @@ if imc < 18.5:
     print("Usuario abaixo do peso")
 elif imc < 25:
     print("usuario esta no peso ideal")
+elif imc < 30:
+    print("Você está acima do peso")
 elif imc < 35:
     print("usuario esta obeso")
 elif imc < 40:
