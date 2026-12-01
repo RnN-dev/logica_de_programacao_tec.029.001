@@ -22,3 +22,7 @@ elif imc < 40:
     print("usuario está com obesidade nivel 2")
 else:
     print("usuario esta com obesidade morbida")
+
+
+## a primeira parte pode ser escrita por exemplo:
+## altura = float(input("Informe sua altura: ").replace(",","."))
