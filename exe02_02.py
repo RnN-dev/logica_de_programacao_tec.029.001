@@ -1,5 +1,5 @@
 nome = input("Informe seu Nome: ")
-massa = input("Informe sua massas: ")
+massa = input("Informe sua massa: ")
 altura = input("Informe sua altura: ").replace(",",".")
 
 nome = str(nome)
@@ -8,7 +8,7 @@ altura = float(altura)
 
 imc = massa/(altura**2)
 
-print(imc)
+print(f"{nome}, seu IMC é {imc:.2f}")
 
 if imc < 18.5:
     print("Usuario abaixo do peso")
