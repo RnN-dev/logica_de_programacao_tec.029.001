@@ -44,8 +44,8 @@ while True:
         }
 
         if selecao not in filmes:
-            print("Opção inválida. Escolha um número de 1 a 5.")
-            input("Pressione Enter para escolher novamente...")
+            print("Opção inválida. Escolha um número de 1 a 5")
+            input("Pressione Enter para escolher novamente")
             continue
 
         filme, sala, idade_minima = filmes[selecao]
